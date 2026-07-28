@@ -77,7 +77,7 @@ Repo ini disiapkan untuk GitHub/GitLab publik. Ringkasannya:
 
 - Tidak ada path mesin, email pribadi, atau secret internal
 - Login QuickPizza memakai **kredensial demo publik** Grafana (`default` / `12345678`) — bukan akun pribadi
-- Output test, `.env`, dan laporan terisi di-ignore (lihat [`.gitignore`](./.gitignore) & [SECURITY.md](./SECURITY.md))
+- Output test, `.env`, dan laporan terisi di-ignore (lihat [`.gitignore`](./.gitignore))
 
 Sebelum push: pastikan tidak menambahkan URL/token staging kantor ke script.
 

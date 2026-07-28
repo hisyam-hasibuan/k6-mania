@@ -36,6 +36,10 @@ summary.json
 *.swo
 .cursor/
 
+# Internal / lokal saja (jangan push)
+SECURITY.md
+FACILITATOR.md
+
 # Misc
 *.tmp
 *.bak
