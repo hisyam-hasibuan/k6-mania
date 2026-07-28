@@ -1,0 +1,50 @@
+[
+  {
+    "name": "light",
+    "customerId": 2001,
+    "restrictions": {
+      "maxCaloriesPerSlice": 400,
+      "mustBeVegetarian": true,
+      "excludedIngredients": ["bacon"],
+      "excludedTools": [],
+      "maxNumberOfToppings": 3,
+      "minNumberOfToppings": 2
+    }
+  },
+  {
+    "name": "classic",
+    "customerId": 2002,
+    "restrictions": {
+      "maxCaloriesPerSlice": 600,
+      "mustBeVegetarian": false,
+      "excludedIngredients": ["anchovies"],
+      "excludedTools": ["knife"],
+      "maxNumberOfToppings": 5,
+      "minNumberOfToppings": 2
+    }
+  },
+  {
+    "name": "loaded",
+    "customerId": 2003,
+    "restrictions": {
+      "maxCaloriesPerSlice": 900,
+      "mustBeVegetarian": false,
+      "excludedIngredients": [],
+      "excludedTools": [],
+      "maxNumberOfToppings": 8,
+      "minNumberOfToppings": 4
+    }
+  },
+  {
+    "name": "simple",
+    "customerId": 2004,
+    "restrictions": {
+      "maxCaloriesPerSlice": 500,
+      "mustBeVegetarian": false,
+      "excludedIngredients": ["pepperoni"],
+      "excludedTools": ["knife"],
+      "maxNumberOfToppings": 4,
+      "minNumberOfToppings": 2
+    }
+  }
+]

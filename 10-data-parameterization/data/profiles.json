@@ -1,0 +1,62 @@
+[
+  {
+    "name": "light",
+    "customerId": 1001,
+    "restrictions": {
+      "maxCaloriesPerSlice": 400,
+      "mustBeVegetarian": true,
+      "excludedIngredients": ["bacon", "pepperoni"],
+      "excludedTools": [],
+      "maxNumberOfToppings": 3,
+      "minNumberOfToppings": 2
+    }
+  },
+  {
+    "name": "classic",
+    "customerId": 1002,
+    "restrictions": {
+      "maxCaloriesPerSlice": 600,
+      "mustBeVegetarian": false,
+      "excludedIngredients": ["anchovies"],
+      "excludedTools": ["knife"],
+      "maxNumberOfToppings": 5,
+      "minNumberOfToppings": 2
+    }
+  },
+  {
+    "name": "loaded",
+    "customerId": 1003,
+    "restrictions": {
+      "maxCaloriesPerSlice": 900,
+      "mustBeVegetarian": false,
+      "excludedIngredients": [],
+      "excludedTools": [],
+      "maxNumberOfToppings": 8,
+      "minNumberOfToppings": 4
+    }
+  },
+  {
+    "name": "vegan_party",
+    "customerId": 1004,
+    "restrictions": {
+      "maxCaloriesPerSlice": 550,
+      "mustBeVegetarian": true,
+      "excludedIngredients": ["mozzarella"],
+      "excludedTools": ["microwave"],
+      "maxNumberOfToppings": 6,
+      "minNumberOfToppings": 3
+    }
+  },
+  {
+    "name": "simple",
+    "customerId": 1005,
+    "restrictions": {
+      "maxCaloriesPerSlice": 500,
+      "mustBeVegetarian": false,
+      "excludedIngredients": ["pepperoni"],
+      "excludedTools": ["knife"],
+      "maxNumberOfToppings": 4,
+      "minNumberOfToppings": 2
+    }
+  }
+]

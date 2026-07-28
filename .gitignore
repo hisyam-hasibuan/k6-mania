@@ -1,0 +1,41 @@
+# Dependencies / OS
+node_modules/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Secrets & local env (jangan commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials.json
+secrets.json
+
+# k6 / test outputs
+results/
+results.json
+*.log
+*.har
+k6-*.json
+summary.json
+*-summary.json
+*-results.json
+
+# Laporan peserta yang sudah diisi (template REPORT.md tetap di-track)
+12-final-project/REPORT.local.md
+12-final-project/my-report.md
+**/REPORT.filled.md
+
+# IDE / editor lokal
+.idea/
+.vscode/
+*.swp
+*.swo
+.cursor/
+
+# Misc
+*.tmp
+*.bak
